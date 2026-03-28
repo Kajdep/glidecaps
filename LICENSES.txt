@@ -1,0 +1,13 @@
+GlideCaps includes third-party software and libraries.
+
+Bundled FFmpeg binaries are distributed with their accompanying license text in FFMPEG-LICENSE.txt.
+
+Python runtime dependencies include open-source packages such as:
+- CustomTkinter
+- tkinterdnd2
+- OpenCV
+- Pillow
+
+Optional cloud transcription can be provided through AssemblyAI when the user chooses to connect an AssemblyAI API key and upload extracted audio.
+
+Please review the bundled notices and the respective project licenses before redistribution.

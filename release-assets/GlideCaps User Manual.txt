@@ -1,0 +1,25 @@
+GlideCaps User Manual
+
+GlideCaps adds styled captions to local videos and shorts, with manual caption editing and optional AssemblyAI cloud transcription.
+
+How to use:
+1. Click Select Video and choose a source clip.
+2. Add caption blocks manually, import an SRT/VTT file, or transcribe with AssemblyAI.
+3. Review and edit caption timing and text.
+4. Adjust font, color, outline, background, size, and placement.
+5. Drag or resize the caption box directly in the preview workspace.
+6. Choose the export aspect and frame mode.
+7. Choose an export file path.
+8. Click Export Captioned Video.
+
+What GlideCaps does:
+- Adds styled captions to videos locally
+- Imports caption files or creates manual caption blocks
+- Supports optional AssemblyAI cloud transcription from extracted audio only
+- Lets you position and style captions inside the preview workspace
+- Exports captioned MP4 files
+
+Notes:
+- FFmpeg and ffprobe are bundled with this release.
+- All processing happens locally on your PC.
+- If you choose cloud transcription, only extracted audio is uploaded to the provider.
